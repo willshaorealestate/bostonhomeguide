@@ -37,6 +37,7 @@ jobs:
           fi
           TITLE=$(grep -oP '(?<=Published ").*(?=" \()' /tmp/publish-output.txt || echo "new post")
           git commit -m "Publish blog post: $TITLE"
+          git pull --rebase origin main
           git push
 
       - name: Flag low queue in job summary

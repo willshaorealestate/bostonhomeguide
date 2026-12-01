@@ -72,4 +72,6 @@ jobs:
             exit 0
           fi
           git commit -m "Update town trends (MLSPIN): ${{ inputs.towns || 'all towns' }}"
+          # Another job (e.g. a blog post) may have pushed during the ~1 hour run
+          git pull --rebase origin ${{ github.ref_name }}
           git push origin HEAD:${{ github.ref_name }}
