@@ -954,4 +954,52 @@ Do I need to tell my lender if I turn my home into a rental? Check your mortgage
 
 What if I'm not sure I want to sell yet? Run the numbers first. Knowing exactly what the home would cost you to hold each month, and what selling would free up, usually makes the decision much clearer.`,
   },
+  {
+    slug: "buy-now-or-wait-for-rates",
+    title: "Should You Buy a Home Now or Wait for Mortgage Rates to Drop?",
+    excerpt: "It's one of the most-asked questions in real estate right now. Here's how to think it through without trying to predict the market.",
+    category: "Buyer Guide",
+    date: "December 2, 2026",
+    img: "https://images.unsplash.com/photo-1626178793926-22b28830aa30?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0",
+    images: ["https://images.unsplash.com/photo-1559067096-d109b66fd5af?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0"],
+    content: `It's one of the most common questions buyers ask right now: should I buy now, or wait until mortgage rates come down? It's a reasonable question, but it's built on a prediction nobody can make reliably. Not economists, not lenders, and not agents. A better approach is to decide based on what you can actually know: your finances, your timeline, and what's happening in the towns you're considering.
+
+**Why Waiting Isn't Automatically the Safer Choice**
+Waiting for lower rates assumes two things: that rates will fall, and that nothing else will change while you wait. Neither is guaranteed. If rates do drop, more buyers typically come back into the market at the same time, which can mean more competition for the same limited number of homes. In much of Greater Boston, where inventory has been tight for years, more competition can push prices up and make it harder to win a home on reasonable terms.
+
+Waiting also has its own costs. Every month you rent is a month of payments that don't build equity, and life events, like a growing family, a new job, or a school year starting, don't wait for the rate environment.
+
+**Why Buying Now Isn't Automatically Right Either**
+None of this means you should rush. Buying before you're ready, financially or personally, is a bigger risk than paying a somewhat higher rate. If the monthly payment at today's rates would stretch your budget, or you're not confident you'll stay in the area for at least a few years, waiting can be the right call for reasons that have nothing to do with rates.
+
+**The Questions That Actually Decide It**
+- Can you comfortably afford the monthly payment at today's rates, without counting on a future refinance?
+- Do you have your down payment and closing costs saved, with an emergency fund still intact afterward?
+- Do you plan to stay in the home long enough for the upfront costs of buying to pay for themselves, typically several years?
+- Is your job and income stable enough to take on a mortgage now?
+- Have you found towns and homes that fit what you need, not just your budget?
+
+If the answer to all of these is yes, the rate environment matters less than it feels like it does.
+
+**What About Refinancing Later?**
+Many buyers plan to buy now and refinance if rates drop. That can work, but treat it as a possible bonus, not the plan. Refinancing has its own closing costs, requires you to qualify again, and depends on rates falling enough to make the math work. Choose a payment you can live with at today's rate, and if a refinance makes sense later, that's a win.
+
+**Ways to Manage the Rate You Get**
+- Shop more than one lender. Rates and fees can differ meaningfully for the same borrower.
+- Ask about buying down your rate with points, and compare what you'd pay upfront against what you'd save each month.
+- Ask sellers about concessions toward your closing costs or a rate buydown, which can be more valuable to you than a lower price.
+- Look at different loan types. An adjustable-rate mortgage can make sense for some buyers who expect to move or refinance within the fixed period, as long as they understand how the rate can change afterward.
+
+Our [mortgage calculator](/mortgage) lets you see how the monthly payment changes at different rates and prices.
+
+**Frequently Asked Questions**
+
+Will home prices drop if I wait? No one can say for sure. In much of Greater Boston, limited inventory has kept prices high even as rates rose, so waiting for both lower rates and lower prices is a bet on two things at once. Our [market report](/market) shows how prices and days on market have moved over the past year.
+
+Is it better to buy with a higher rate or wait for a lower one? It depends on your situation, not the market. If you're financially ready and plan to stay put, buying at a payment you can afford is usually more important than timing the rate.
+
+How much does a 1% difference in rate actually change my payment? It depends on the loan amount. On a larger loan, it can mean several hundred dollars a month, which is why it's worth running your own numbers in a mortgage calculator rather than relying on rules of thumb.
+
+Should I wait until spring to buy? Spring usually brings more listings, but also more buyers. Fall and winter often have less competition, and motivated sellers. A well-prepared buyer can find the right home in any season.`,
+  },
 ];
