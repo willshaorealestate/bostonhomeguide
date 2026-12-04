@@ -1002,4 +1002,59 @@ How much does a 1% difference in rate actually change my payment? It depends on 
 
 Should I wait until spring to buy? Spring usually brings more listings, but also more buyers. Fall and winter often have less competition, and motivated sellers. A well-prepared buyer can find the right home in any season.`,
   },
+  {
+    slug: "cost-to-sell-home-massachusetts",
+    title: "How Much Does It Cost to Sell a Home in Massachusetts?",
+    excerpt: "From the deed excise tax to your attorney and agent, here's what Massachusetts sellers actually pay, and what to budget before you list.",
+    category: "Seller Guide",
+    date: "December 4, 2026",
+    img: "https://images.unsplash.com/photo-1782024743263-bb153ea077e1?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0",
+    images: ["https://images.unsplash.com/photo-1709080381729-965c62ab0471?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0"],
+    content: `When you sell a home, the sale price isn't what you walk away with. Between commissions, taxes, fees, and preparation costs, the total cost of selling usually adds up to a meaningful share of the price. Knowing the numbers ahead of time helps you set realistic expectations and plan your next move. Here's what Massachusetts sellers typically pay.
+
+**Real Estate Commissions**
+Commission is usually the largest selling cost. It's always negotiable and not set by law, and it should be discussed and agreed on in writing before you list. Since practice changes in August 2024, offers to pay a buyer's agent can no longer be advertised on MLS listings. As a seller, you decide whether to offer compensation to a buyer's agent, or to consider it if a buyer asks for it in their offer. Talk through those options with your listing agent before you go to market.
+
+**The Massachusetts Deed Excise Tax**
+Massachusetts charges a deed excise tax, often called "tax stamps," when a property sells, and by custom the seller pays it. The rate is $4.56 per $1,000 of the sale price across Greater Boston and most of the state. On an $800,000 sale, that's $3,648. Barnstable County (Cape Cod) charges a higher rate.
+
+**Attorney Fees**
+In Massachusetts, closings are handled by attorneys. Most sellers hire their own attorney to prepare the deed, review the Purchase and Sale Agreement, and handle payoffs and closing documents. Fees vary, so ask for a quote up front.
+
+**Paying Off Your Mortgage**
+Your mortgage and any home equity line of credit are paid off at closing from the sale proceeds. The payoff includes interest through the closing date, and there's a small fee to record the discharge of the mortgage. Ask your lender for a payoff estimate early so there are no surprises.
+
+**Massachusetts-Specific Requirements**
+- Smoke and carbon monoxide certificate: before closing, the local fire department inspects the detectors and issues a certificate, for a fee set by each town
+- Title 5 septic inspection: required for homes with a septic system, with the cost depending on the system
+- Condo 6(d) certificate: if you're selling a condo, the association issues a certificate confirming your condo fees are paid up, and may charge a fee for it
+
+**Adjustments at Closing**
+Property taxes, water and sewer charges, and sometimes fuel oil in the tank are prorated between buyer and seller at closing, so you'll either pay or receive the difference depending on what's already been paid.
+
+**Preparing the Home**
+Pre-listing costs are optional but often pay for themselves: fresh paint, deep cleaning, minor repairs, landscaping, and staging. Our guide to [improvements that actually add value](/blog/home-improvements-that-add-value) covers where that money is best spent.
+
+**Negotiated Costs**
+After the buyer's [inspection](/blog/home-inspection-massachusetts), you may agree to repairs or a credit at closing. Buyers sometimes also ask for help with their closing costs. These are negotiated, not required, but they're worth budgeting for.
+
+**Moving and the Overlap Between Homes**
+Don't forget the cost of the move itself, and any period where you're carrying two homes, renting short-term, or storing belongings between closings.
+
+**Capital Gains Taxes**
+Most homeowners selling a primary residence owe little or no capital gains tax: if you've lived in the home for at least 2 of the last 5 years, up to $250,000 of gain ($500,000 for married couples filing jointly) is generally excluded. Gains above that, or on a home that wasn't your primary residence, may be taxable at both the federal and state level. A tax professional can tell you what applies to you.
+
+**A Simple Way to Estimate Your Net Proceeds**
+Start with your expected sale price, then subtract your mortgage payoff, commission, deed excise tax, attorney fee, and an allowance for preparation, repairs or credits, and moving. A [home valuation](/sell) based on recent sales nearby gives you a realistic starting point for the sale price.
+
+**Frequently Asked Questions**
+
+Who pays the transfer tax in Massachusetts, buyer or seller? By custom, the seller pays the deed excise tax, at $4.56 per $1,000 of the sale price in most of the state.
+
+Are real estate commissions negotiable? Yes. Commissions are not set by law, and the terms are agreed on in writing between you and your agent.
+
+Do I need a lawyer to sell a house in Massachusetts? Closings in Massachusetts are conducted by attorneys, and most sellers hire their own attorney to represent them.
+
+When do I get the money from my sale? Proceeds are typically disbursed at or shortly after closing, once the deed is recorded and your mortgage is paid off.`,
+  },
 ];
