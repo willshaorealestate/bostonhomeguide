@@ -1057,4 +1057,54 @@ Do I need a lawyer to sell a house in Massachusetts? Closings in Massachusetts a
 
 When do I get the money from my sale? Proceeds are typically disbursed at or shortly after closing, once the deed is recorded and your mortgage is paid off.`,
   },
+  {
+    slug: "adus-massachusetts-homeowners",
+    title: "ADUs in Massachusetts: What Homeowners Can Build Now",
+    excerpt: "Since February 2025, most Massachusetts homeowners can add an accessory dwelling unit without a special permit. Here's what the law allows and what to know first.",
+    category: "Local Guide",
+    date: "December 8, 2026",
+    img: "https://images.unsplash.com/photo-1715766998279-0752e7e5f7db?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0",
+    images: ["https://images.unsplash.com/photo-1783870083960-18cd5c3a4e00?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0"],
+    content: `An accessory dwelling unit, or ADU, is a small, self-contained home on the same lot as a single-family house: an in-law apartment, a unit over the garage, or a backyard cottage. Until recently, most Massachusetts towns made them hard or impossible to build. That changed with the state's Affordable Homes Act, and it's opened up new options for homeowners who want space for aging parents, adult kids, or rental income.
+
+**What Changed**
+Since February 2, 2025, Massachusetts allows one ADU "by right" on lots in single-family zoning districts. By right means you don't need a special permit, a variance, or a public hearing for a qualifying ADU, as long as it meets the state's standards and reasonable local rules. The law applies to every city and town except Boston, which has its own ADU rules.
+
+**The Basic Requirements**
+- Size: the ADU can be no larger than 900 square feet, or half the gross floor area of the main house, whichever is smaller
+- One by right: one ADU per lot is allowed by right; additional units still need local approval
+- Attached or detached: it can be part of the main house, like a basement or attic apartment, or a separate building on the lot
+- Building code: the ADU has to meet the same building, health, and safety codes as any other home
+
+Towns can still apply reasonable rules on things like setbacks and design, so check with your local building department before you plan. If your home has a septic system, its capacity can also limit what you can add.
+
+**Paying for an ADU**
+Building an ADU is a real construction project, and costs vary widely depending on whether you're converting existing space or building something new. Since spring 2026, MassHousing has offered an ADU loan program for income-eligible homeowners, with second mortgages of up to $250,000 for a detached ADU or $150,000 for an attached one, for homeowners who already have their designs and permits in hand. Program details can change, so check [MassHousing](https://www.masshousing.com) for current terms. Many homeowners also use a home equity line of credit or a renovation loan.
+
+**Why Homeowners Are Building Them**
+- Multigenerational living: a parent can live close by with their own space and privacy
+- Adult children: a way to give young adults an affordable start without sharing a kitchen
+- Rental income: a long-term rental can help offset your mortgage and property taxes
+- Aging in place: some homeowners build an ADU to move into themselves and rent or give the main house to family
+
+**What to Think About Before You Build**
+- Your budget, including design, permitting, utilities, and site work, not just construction
+- How it affects your property taxes, since an ADU adds assessed value
+- Your homeowner's insurance, which will need to cover the new unit
+- If you plan to rent it out, Massachusetts landlord rules, including how security deposits must be handled
+- How it fits your lot: setbacks, parking, access, and privacy for both households
+
+**Does an ADU Add Value?**
+An ADU can make a home more appealing to buyers looking for multigenerational space or income potential. How much value it adds depends on the town, the quality of the unit, and how it fits the property, so it's worth looking at recent sales of homes with ADUs nearby before assuming a return. If you're thinking about buying a home with an existing ADU, our [town guides](/neighborhoods) are a good place to compare areas.
+
+**Frequently Asked Questions**
+
+Do I need a special permit to build an ADU in Massachusetts? Not for a qualifying ADU in a single-family zoning district outside Boston. You'll still need a building permit and must meet code and reasonable local requirements.
+
+How big can an ADU be? Up to 900 square feet, or half the gross floor area of the main house, whichever is smaller.
+
+Can I rent out my ADU? Generally, yes, as a long-term rental, but check your town's rules, since some communities restrict short-term rentals.
+
+Does the ADU law apply in Boston? No. Boston is exempt from the state law and has its own ADU program and rules.`,
+  },
 ];
