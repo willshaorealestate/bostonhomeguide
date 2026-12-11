@@ -24,26 +24,26 @@ const SELL_IMAGE = "/images/towns/belmont.jpeg"; // same house as the Sell page 
 // Order matters: the first cards get the most attention, especially on phones.
 // Prices (MLS PIN) and high school ranks (Boston Magazine 2026) match client/src/data/neighborhoods.ts.
 const neighborhoods = [
-  { name: "Lexington", medianPrice: "$1.9M", schoolRank: "#3", img: "/images/towns/lexington.jpeg" },
-  { name: "Bedford", medianPrice: "$921K", schoolRank: "#14", img: "/images/towns/bedford.jpeg" },
-  { name: "Concord", medianPrice: "$1.23M", schoolRank: "#15", img: "/images/towns/concord.jpeg" },
-  { name: "Acton", medianPrice: "$805K", schoolRank: "#25", img: "/images/towns/acton.jpeg" },
-  { name: "Arlington", medianPrice: "$1.02M", schoolRank: "#23", img: "/images/towns/arlington.jpeg" },
-  { name: "Winchester", medianPrice: "$1.56M", schoolRank: "#27", img: "/images/towns/winchester.jpeg" },
-  { name: "Waltham", medianPrice: "$787K", schoolRank: "#113", img: "/images/towns/waltham.jpeg" },
-  { name: "Cambridge", medianPrice: "$1.06M", schoolRank: "#62", img: "/images/towns/cambridge.jpeg" },
+  { name: "Lexington", medianPrice: "$2.01M", schoolRank: "#3", img: "/images/towns/lexington.jpeg" },
+  { name: "Bedford", medianPrice: "$985K", schoolRank: "#14", img: "/images/towns/bedford.jpeg" },
+  { name: "Concord", medianPrice: "$1.38M", schoolRank: "#15", img: "/images/towns/concord.jpeg" },
+  { name: "Acton", medianPrice: "$800K", schoolRank: "#25", img: "/images/towns/acton.jpeg" },
+  { name: "Arlington", medianPrice: "$1.04M", schoolRank: "#23", img: "/images/towns/arlington.jpeg" },
+  { name: "Winchester", medianPrice: "$1.35M", schoolRank: "#27", img: "/images/towns/winchester.jpeg" },
+  { name: "Waltham", medianPrice: "$785K", schoolRank: "#113", img: "/images/towns/waltham.jpeg" },
+  { name: "Cambridge", medianPrice: "$1.12M", schoolRank: "#62", img: "/images/towns/cambridge.jpeg" },
 ];
 
 const heroTowns = ["Lexington", "Bedford", "Concord", "Acton", "Arlington"];
 
 // Update monthly alongside Market.tsx
 const marketStats = [
-  { value: "$806K", label: "Median sale price" },
+  { value: "$810K", label: "Median sale price" },
   { value: "46 days", label: "Average days on market" },
-  { value: "100%", label: "Sale-to-list price" },
-  { value: "1,572", label: "Homes for sale" },
+  { value: "99%", label: "Sale-to-list price" },
+  { value: "798", label: "Homes for sale" },
 ];
-const MARKET_PERIOD = "Greater Boston · October 2026";
+const MARKET_PERIOD = "Greater Boston · November 2026";
 
 // Kept inline (not imported from data/blogPosts) so the full article text isn't bundled into the homepage.
 const latestGuides = [
