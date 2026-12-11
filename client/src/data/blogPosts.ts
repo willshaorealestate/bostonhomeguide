@@ -1107,4 +1107,60 @@ Can I rent out my ADU? Generally, yes, as a long-term rental, but check your tow
 
 Does the ADU law apply in Boston? No. Boston is exempt from the state law and has its own ADU program and rules.`,
   },
+  {
+    slug: "buying-condo-massachusetts",
+    title: "Buying a Condo in Massachusetts: What to Check Before You Buy",
+    excerpt: "With a condo, you're buying into an association as well as a unit. Here's what to look at before you make an offer.",
+    category: "Buyer Guide",
+    date: "December 11, 2026",
+    img: "https://images.unsplash.com/photo-1778600563885-1e99d6599056?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0",
+    images: ["https://images.unsplash.com/photo-1760387113548-47ef9c5bf57d?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0"],
+    content: `Condos are often the most accessible way to buy in Greater Boston, especially in and around the city, and they come with real advantages: less maintenance, often a better location for the price, and someone else handling the roof and the snow. But when you buy a condo, you're buying into an association too. Its finances, rules, and condition affect your costs and your experience as much as the unit itself.
+
+**What Your Condo Fee Covers**
+Condo fees, also called common charges, vary widely, and so does what they include. Before comparing two condos on fee alone, find out what each one covers:
+- Building insurance, exterior maintenance, and common area upkeep
+- Snow removal and landscaping
+- Water and sewer, heat, or hot water in some buildings
+- Contributions to the reserve fund for future repairs
+
+A lower fee isn't always a better deal if it means the association isn't saving enough for the big-ticket items ahead.
+
+**Reserves and Special Assessments**
+Every building eventually needs a new roof, new windows, masonry work, or a new boiler. A healthy association saves for those through a reserve fund. If reserves are thin, owners can be hit with a special assessment, a one-time charge that can run into the thousands. Ask for the association's budget, its current reserve balance, and whether any special assessments are planned or being discussed.
+
+**Small Associations**
+Much of Greater Boston's condo housing is in converted two- and three-family homes, where the "association" is just you and one or two neighbors. These can work very well, but they're often self-managed, with smaller reserves and decisions that depend on everyone agreeing. Ask how decisions are made, how expenses are split, and whether there's any written budget or reserve at all.
+
+**The Documents to Review**
+- The master deed, declaration of trust, and bylaws, which set the rules
+- Rules and regulations, including pets, rentals, renovations, and parking
+- The current budget and the most recent financial statements
+- Minutes from recent association meetings, which often reveal upcoming projects, disputes, or assessments
+- The master insurance policy
+
+Your attorney will review the legal documents, but read the meeting minutes and budget yourself. They tell you a lot about how the building is run.
+
+**Insurance**
+The association's master policy covers the building and common areas. You'll also need your own condo policy, often called an HO-6, to cover your unit's interior, your belongings, and liability. Ask what the master policy's deductible is, since owners can be responsible for part of it after a claim.
+
+**Financing a Condo**
+Lenders look at the association as well as you. Things like the share of units that are owner-occupied, the association's reserves, and any pending litigation can affect your financing options. If you're using an FHA or VA loan, the condo may need to meet that program's requirements. Ask your lender early in your search, not after you've made an offer.
+
+**The 6(d) Certificate**
+At closing, Massachusetts law provides for a 6(d) certificate from the association, confirming whether the seller owes any unpaid condo fees or assessments. It protects you from inheriting someone else's unpaid charges. Your attorney will make sure it's in place.
+
+**The Unit Itself**
+A home [inspection](/blog/home-inspection-massachusetts) still matters for a condo. The inspector will focus on your unit's systems, like the electrical, plumbing, heating and cooling, and windows, and can flag visible issues with common areas that are worth asking the association about.
+
+**Frequently Asked Questions**
+
+Are condo fees tax deductible? Not for a home you live in. They can be deductible as an expense if you rent the unit out.
+
+Can condo fees go up? Yes. Fees are set by the association's annual budget and can rise with costs like insurance, utilities, and repairs.
+
+Can I rent out my condo? It depends on the association's rules. Some limit or prohibit rentals, or require a minimum lease term, so check the documents before you buy if renting might be part of your plans.
+
+Is a condo a good first home? It can be: less maintenance, often a better location for the price, and a way to start building equity. Just make sure the association is financially healthy, and that the fee fits your budget. Our [mortgage calculator](/mortgage) can help you factor the fee into your monthly cost.`,
+  },
 ];
