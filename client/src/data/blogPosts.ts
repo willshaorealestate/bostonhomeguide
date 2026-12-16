@@ -1163,4 +1163,59 @@ Can I rent out my condo? It depends on the association's rules. Some limit or pr
 
 Is a condo a good first home? It can be: less maintenance, often a better location for the price, and a way to start building equity. Just make sure the association is financially healthy, and that the fee fits your budget. Our [mortgage calculator](/mortgage) can help you factor the fee into your monthly cost.`,
   },
+  {
+    slug: "buyer-agreements-commissions-explained",
+    title: "Buyer Agreements and Agent Commissions: What Changed and What It Means for You",
+    excerpt: "Since August 2024, buyers sign a written agreement with their agent before touring homes. Here's what that agreement covers and the questions to ask.",
+    category: "Buyer Guide",
+    date: "December 16, 2026",
+    img: "https://images.unsplash.com/photo-1775163024488-e88e4a71179f?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0",
+    images: ["https://images.unsplash.com/photo-1763729805496-b5dbf7f00c79?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0"],
+    content: `If you're starting a home search, you'll notice one change from how things used to work: before you tour a home with an agent, you'll be asked to sign a written agreement. That's the result of industry practice changes that took effect on August 17, 2024. Here's what changed, what the agreement covers, and what to ask before you sign.
+
+**What Changed in 2024**
+Two practice changes affect buyers most:
+- Written agreements before touring: agents working with buyers through the MLS must have a written agreement with the buyer before touring a home, in person or virtually.
+- Compensation offers moved off the MLS: listings can no longer advertise an offer to pay the buyer's agent. Sellers can still choose to pay a buyer's agent, and that's now worked out directly between the parties.
+
+Sellers can still offer concessions, such as help with a buyer's closing costs, and those can be shown on the MLS.
+
+**What the Written Agreement Covers**
+A buyer agreement spells out the working relationship:
+- The services your agent will provide
+- How your agent is compensated, stated as a specific amount or rate, and how it's earned
+- How long the agreement lasts, and whether it covers specific homes, specific towns, or your whole search
+- Whether it's exclusive, meaning you work only with that agent for its term
+- How either side can end it
+
+Commissions are not set by law and are negotiable. The agreement has to state that clearly, and the amount your agent receives can't exceed what's in the agreement.
+
+**Who Pays the Buyer's Agent?**
+It can be paid in a few ways. A seller may agree to pay the buyer's agent, either as a policy for their listing or because you ask for it in your offer. If the seller pays less than what's in your agreement, or nothing, you'd owe the difference under the terms you agreed to. Some buyers ask the seller for a concession toward their costs instead. Your agent should walk you through how each option affects your offer before you write one.
+
+**Questions to Ask Before You Sign**
+- How long does this agreement last, and can I shorten it?
+- Is it for one home, one town, or my entire search?
+- What happens if I want to end the agreement early?
+- What services are included, and is anything extra?
+- If the seller offers to pay part or all of your compensation, how is that handled?
+- If I find a home on my own, or through an open house, does the agreement still apply?
+
+A clear agreement protects you as much as the agent. If anything is unclear, ask for it to be explained or changed in writing before you sign.
+
+**Touring Without an Agreement**
+You can still visit open houses on your own, and you can contact a listing agent directly about a home. The written agreement requirement applies when you work with an agent to tour homes on your behalf.
+
+**Frequently Asked Questions**
+
+Do I have to sign a buyer agreement to see a house? If an agent is showing you homes, yes. Agents who use the MLS need a written agreement before touring with you. You can still attend open houses without one.
+
+Can I negotiate my agent's commission? Yes. Commissions are not set by law and are always negotiable.
+
+Will I have to pay my agent out of pocket? Only if the seller doesn't cover your agent's compensation and your agreement says you're responsible for it. Many buyers ask the seller to cover it as part of their offer.
+
+Can I sign an agreement for just one home? Often, yes. Agreements can be limited to a specific property, a set time period, or a specific area. Ask for the scope that fits how you want to work.
+
+Does this change anything for sellers? Sellers no longer see compensation offers on the MLS, so they decide directly whether to offer anything to a buyer's agent, or respond to what a buyer asks for. Our guide to [what it costs to sell a home in Massachusetts](/blog/cost-to-sell-home-massachusetts) covers the seller side.`,
+  },
 ];
