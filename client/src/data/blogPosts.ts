@@ -1218,4 +1218,65 @@ Can I sign an agreement for just one home? Often, yes. Agreements can be limited
 
 Does this change anything for sellers? Sellers no longer see compensation offers on the MLS, so they decide directly whether to offer anything to a buyer's agent, or respond to what a buyer asks for. Our guide to [what it costs to sell a home in Massachusetts](/blog/cost-to-sell-home-massachusetts) covers the seller side.`,
   },
+  {
+    slug: "divorce-and-the-family-home",
+    title: "Divorce and the Family Home: How to Handle the House",
+    excerpt: "When a marriage ends, the house is often the biggest shared asset and the hardest decision. Here are the options, and what to know about each.",
+    category: "Life Stage",
+    date: "December 17, 2026",
+    img: "https://images.unsplash.com/photo-1741156386380-0236c72eb6f9?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0",
+    images: ["https://images.unsplash.com/photo-1744782351841-9cc6b86a5add?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0"],
+    content: `Going through a divorce is hard enough without having to figure out what happens to the house. For many couples, the home is the largest shared asset and the most emotional one, especially when kids are involved. The decisions are ultimately worked out between you, your spouse, and your attorneys or mediator, but understanding the real estate side ahead of time makes those conversations easier and helps avoid costly mistakes.
+
+**How Massachusetts Divides the Home**
+Massachusetts is an equitable distribution state. Under state law (M.G.L. c. 208, § 34), the home is treated as one asset within everything the couple owns, and the division is meant to be fair, which doesn't always mean an even 50/50 split. Your attorney or mediator can explain how that applies to your situation.
+
+**The Three Main Options**
+Most couples end up choosing one of these paths:
+- Sell the home and divide the proceeds: a clean break, and often the simplest option when neither spouse can afford the home on their own
+- One spouse buys out the other: one spouse keeps the home and pays the other their share of the equity, usually by refinancing
+- Keep owning it together for a while: for example, until the kids finish school, with one spouse living there under the divorce agreement and a clear plan for selling later
+
+**Start With a Realistic Value**
+Every option depends on what the home is worth today. An appraisal, or a market analysis based on recent comparable sales, gives both sides a neutral starting point. Spouses often have different ideas about the value, so agreeing early on how it will be determined can prevent disputes later. Our [market report](/market) and [town guides](/neighborhoods) show how prices are trending.
+
+**If You're Selling**
+- Both owners have to sign the listing agreement and the sale, so agree up front on the list price, how you'll respond to offers, and who handles showings
+- Decide who pays the mortgage, taxes, and upkeep until closing, and how those payments are credited when the proceeds are divided
+- Agree on what happens if the home doesn't sell as quickly as expected, such as when and by how much to adjust the price
+- Keep the home show-ready, even if one spouse has already moved out
+- Ask your agent to communicate with both of you equally and in writing, so everyone has the same information at the same time
+
+**If One Spouse Is Keeping the Home**
+- The buyout is usually based on the equity: the home's value minus the mortgage balance, divided according to your agreement
+- A divorce decree doesn't remove anyone from the mortgage. The lender wasn't part of your divorce, so both spouses stay responsible for the loan until it's refinanced into one name or assumed with the lender's approval
+- Signing the deed over to your spouse doesn't take your name off the loan either, so the order of steps matters, and your attorneys will coordinate it
+- The spouse keeping the home needs to qualify for the mortgage on their own income, so talk to a lender before the agreement is finalized
+- If the current mortgage has a low rate, ask the lender whether it can be assumed, since refinancing means a new loan at today's rates
+
+**If You Keep Owning It Together for a While**
+Staying put can give children stability during a hard transition, but it also keeps you financially tied to your former spouse. A written agreement should spell out who lives there, who pays what, who handles repairs, and exactly when and how the home will be sold.
+
+**Tax Considerations**
+- Transferring the home, or your share of it, to a spouse or former spouse as part of a divorce generally doesn't trigger a taxable gain or loss
+- If you sell while still married and file a joint return, up to $500,000 of gain can generally be excluded. After the divorce, each owner can generally exclude up to $250,000
+- If your divorce or separation agreement allows your former spouse to keep living in the home, that time can count toward your own residency requirement for the exclusion when the home is later sold
+
+The details matter, so confirm how these apply to you with a tax professional before anything is finalized.
+
+**Planning Your Next Home**
+Whether you're moving out or staying, think through your next step: what you can comfortably afford on one income, whether you'll [rent or buy](/blog/buying-vs-renting-greater-boston), and which towns keep you close to your kids' schools and routines. Our [mortgage calculator](/mortgage) can show what a new monthly payment would look like.
+
+**Frequently Asked Questions**
+
+Who gets the house in a Massachusetts divorce? There's no automatic rule. The home is one asset in the overall division, and couples often decide through their own agreement. If a judge decides, the court weighs a list of factors to reach a fair result, which isn't necessarily an equal one.
+
+Can we sell the house before the divorce is final? Often, yes, if both owners agree. Talk to your attorneys first, since the timing can affect taxes and how the proceeds are handled.
+
+Does the spouse who moves out still have to pay the mortgage? If your name is on the loan, you're responsible to the lender until the loan is refinanced or assumed, whatever your divorce agreement says about who makes the payments.
+
+What if my spouse and I can't agree on selling? Your attorneys or a mediator can help, and in some cases the court decides. A neutral valuation and clear information about each option often make agreement easier.
+
+Should I keep the house for the kids' sake? It's an understandable instinct. Just make sure the full cost of the home fits your budget after the divorce, since a home you can't comfortably afford can add stress rather than stability.`,
+  },
 ];
