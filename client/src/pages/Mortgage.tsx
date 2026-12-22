@@ -11,6 +11,7 @@ import FloatingCTA from "@/components/FloatingCTA";
 import { toast } from "sonner";
 import { useSEO } from "@/lib/seo";
 import { trackLead } from "@/lib/analytics";
+import { submitToFub, isValidEmail, isValidPhone } from "@/lib/fub";
 import { PieChart, Pie, Cell, Tooltip, ResponsiveContainer, Legend } from "recharts";
 
 function formatCurrency(n: number) {
@@ -175,21 +176,41 @@ function SliderInput({
   );
 }
 
+const MORTGAGE_FAQS = [
+  {
+    q: "How do I estimate property tax for a home in Massachusetts?",
+    a: "Divide the home's assessed value by 1,000 and multiply by the town's residential tax rate. A home assessed at $800,000 in a town with a $12 rate owes $9,600 a year. The listing or the town assessor's website will show the current bill.",
+  },
+  {
+    q: "What interest rate should I use?",
+    a: "Use the rate a lender has quoted you, if you have one. If not, start with the current national average and try half a point higher and lower to see how much the payment moves.",
+  },
+  {
+    q: "How much house can I afford in the Boston area?",
+    a: "Lenders look at your total monthly debts compared with your income, along with your credit and savings. Start from a monthly payment you're comfortable with and adjust the home price until the calculator matches it. A lender can then confirm what you qualify for.",
+  },
+  {
+    q: "How much do I need for a down payment in Massachusetts?",
+    a: "Some first-time buyer loans start at 3% down, FHA loans at 3.5%, and VA loans at 0% for eligible veterans. Putting 20% down on a conventional loan avoids private mortgage insurance.",
+  },
+];
+
 export default function MortgagePage() {
   useSEO({
-    title: "Mortgage Calculator for Greater Boston | Will Shao",
-    description: "Estimate your monthly mortgage payment for Greater Boston homes. Includes principal, interest, taxes, and insurance. Free calculator with MA property tax estimates.",
+    title: "Massachusetts Mortgage Calculator with Taxes & Insurance",
+    description: "Free Massachusetts mortgage calculator. Estimate the full monthly payment on a Boston-area home, including property tax, insurance and condo fees.",
     canonical: "https://bostonhomeguide.com/mortgage",
   });
   const [homePrice, setHomePrice] = useState(875000);
   const [downPct, setDownPct] = useState(20);
-  const [rate, setRate] = useState(6.75);
+  const [rate, setRate] = useState(7.125);
   const [term, setTerm] = useState(30);
   const [tax, setTax] = useState(8750);
   const [hoa, setHoa] = useState(0);
   const [insurance, setInsurance] = useState(1500);
   const [showAmort, setShowAmort] = useState(false);
   const [leadForm, setLeadForm] = useState({ name: "", email: "", phone: "" });
+  const [submitting, setSubmitting] = useState(false);
 
   const downPayment = (homePrice * downPct) / 100;
   const result = useMemo(
@@ -211,11 +232,36 @@ export default function MortgagePage() {
 
   const COLORS = ["#0D2137", "#C89B3C", "#1976A8", "#1A3A5C"];
 
-  const handleLeadSubmit = (e: React.FormEvent) => {
+  const handleLeadSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    toast.success("Great! Will will connect you with a trusted local lender within 1 business day.");
-    trackLead("mortgage-lender-connect");
-    setLeadForm({ name: "", email: "", phone: "" });
+    const [firstName, ...rest] = leadForm.name.trim().split(/\s+/);
+    if (!firstName || !isValidEmail(leadForm.email)) {
+      toast.error("Please enter your name and a valid email address.");
+      return;
+    }
+    if (leadForm.phone && !isValidPhone(leadForm.phone)) {
+      toast.error("Please enter a valid phone number.");
+      return;
+    }
+    setSubmitting(true);
+    try {
+      await submitToFub({
+        source: "Website — Mortgage Calculator",
+        firstName,
+        lastName: rest.join(" "),
+        email: leadForm.email,
+        phone: leadForm.phone,
+        interest: "buying",
+        extraNote: `Wants to be connected with a lender. Calculator: ${formatCurrency(homePrice)} home, ${downPct}% down, ${rate}% rate, ${term}-year loan, about ${formatCurrency(result.total)}/month`,
+      });
+      toast.success("Great! Will will connect you with a trusted local lender within 1 business day.");
+      trackLead("mortgage-lender-connect");
+      setLeadForm({ name: "", email: "", phone: "" });
+    } catch {
+      toast.error("Something went wrong. Please call (781) 456-3541 directly.");
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -229,7 +275,7 @@ export default function MortgagePage() {
         <div className="container text-center">
           <p className="text-sm font-semibold text-[#C89B3C] mb-3">Planning Tools</p>
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
-            Mortgage Calculator
+            Massachusetts Mortgage Calculator
           </h1>
           <p className="text-white/70 font-body text-lg max-w-xl mx-auto">
             Estimate your monthly payment, total interest, and amortization schedule for any
@@ -461,8 +507,8 @@ export default function MortgagePage() {
                       className="w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm font-body text-[#0D2137] focus:outline-none focus:border-[#0D2137]"
                     />
                   ))}
-                  <button type="submit" className="btn-gold w-full text-sm text-center py-2.5">
-                    Connect Me with a Lender
+                  <button type="submit" disabled={submitting} className="btn-gold w-full text-sm text-center py-2.5 disabled:opacity-60">
+                    {submitting ? "Sending..." : "Connect Me with a Lender"}
                   </button>
                   <p className="text-xs text-gray-400 font-body text-center leading-relaxed">
                     By submitting this form, you agree to be contacted by Firefly Real Estate, Inc., d/b/a Will Shao at REMAX Executive Realty, by phone, text message, and email regarding your real estate inquiry. Msg &amp; data rates may apply. Message frequency varies. Reply STOP to unsubscribe, HELP for help. Your information will never be sold or shared with third parties for promotional purposes. See our{" "}
@@ -473,6 +519,41 @@ export default function MortgagePage() {
                 </form>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* How to use the calculator */}
+      <section className="pb-16">
+        <div className="container">
+          <div className="max-w-3xl">
+            <h2 className="text-2xl font-bold text-[#0D2137] mb-4">What Goes Into a Massachusetts Mortgage Payment</h2>
+            <p className="text-gray-600 font-body leading-relaxed mb-4">
+              Your monthly payment is usually four things: loan principal, interest, property tax and
+              homeowner's insurance. Condos add a monthly fee. If you put down less than 20% on a
+              conventional loan, you'll likely pay private mortgage insurance (PMI) too, which this
+              calculator doesn't include.
+            </p>
+            <p className="text-gray-600 font-body leading-relaxed mb-8">
+              For example, an $800,000 home with 20% down is a $640,000 loan. At a 7% rate over 30 years,
+              principal and interest come to about $4,258 a month. A $9,600 yearly tax bill adds $800, and
+              $1,800 of insurance adds $150, for a total of about $5,208.
+            </p>
+            <h2 className="text-2xl font-bold text-[#0D2137] mb-4">Common Questions</h2>
+            <dl>
+              {MORTGAGE_FAQS.map((faq) => (
+                <div key={faq.q} className="py-4 border-t border-gray-100">
+                  <dt className="font-bold text-[#0D2137] font-body mb-1.5">{faq.q}</dt>
+                  <dd className="text-gray-600 font-body leading-relaxed">{faq.a}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="text-gray-600 font-body leading-relaxed mt-6">
+              Next, see{" "}
+              <Link href="/blog/how-much-to-buy-home-massachusetts" className="text-[#1D5C9E] font-semibold hover:underline">how much you need to buy a home in Massachusetts</Link>,{" "}
+              <Link href="/blog/first-time-buyer-programs-massachusetts" className="text-[#1D5C9E] font-semibold hover:underline">first-time buyer programs</Link>, or current prices in our{" "}
+              <Link href="/market" className="text-[#1D5C9E] font-semibold hover:underline">market report</Link>.
+            </p>
           </div>
         </div>
       </section>
