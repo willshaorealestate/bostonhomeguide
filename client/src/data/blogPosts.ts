@@ -66,7 +66,7 @@ Massachusetts closing costs typically run 2-4% of the purchase price:
 - Lender fees: $1,500-$3,000
 - Title insurance: $1,000-$2,500
 - Attorney fees: $800-$1,500
-- Recording fees: $200-$400
+- Recording fees: $155 for the deed and $205 for the mortgage, plus smaller filings
 - Prepaid items (taxes, insurance): $3,000-$6,000
 
 **Monthly Expenses**
@@ -162,6 +162,7 @@ For a full picture of upfront and monthly costs, see [how much you need to buy a
   {
     slug: "boston-vs-suburbs",
     title: "Boston vs. Suburbs: Where Should You Buy?",
+    seoTitle: "Living in Boston vs. the Suburbs: How to Choose",
     excerpt: "A practical comparison of city living vs. suburban life in Greater Boston — schools, commute, value, and lifestyle.",
     category: "Buyer Guide",
     date: "September 1, 2026",
@@ -169,7 +170,7 @@ For a full picture of upfront and monthly costs, see [how much you need to buy a
     images: [
       "https://images.unsplash.com/photo-1628624747186-a941c476b7ef?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0",
     ],
-    content: `One of the most common questions we hear from buyers is: "Should we buy in Boston or move to the suburbs?" The answer depends on your priorities, lifestyle, and life stage.
+    content: `Buy in Boston if you want to walk to work, restaurants and the T, and can live with less space. Buy in the suburbs if you want a yard, more bedrooms and a town school system, and can live with a longer commute. Most buyers we work with want some of each, so here's how to compare them.
 
 **The Case for Boston**
 Boston proper offers walkability, cultural amenities, and proximity to world-class restaurants, museums, and entertainment. Neighborhoods like South End, Back Bay, and Jamaica Plain offer vibrant urban lifestyles. However, space comes at a premium in the city's most walkable neighborhoods.
@@ -192,7 +193,34 @@ This is often the deciding factor for many buyers. Greater Boston's suburban sch
 For the same budget, you'll get significantly more space in the suburbs than in Boston's most in-demand neighborhoods — the tradeoff is commute time and a different day-to-day lifestyle.
 
 **The Bottom Line**
-There's no universal right answer. It comes down to how you weigh commute, schools, lifestyle and budget, and which tradeoffs you're comfortable making for the life you want.`,
+There's no universal right answer. It comes down to how you weigh commute, schools, lifestyle and budget, and which tradeoffs you're comfortable making for the life you want.
+
+**The Middle Ground: Close-In Suburbs**
+You don't have to choose one extreme. Several towns next to Boston and Cambridge offer walkable centers along with more space:
+- Brookline, Somerville and Medford have T service in town
+- Arlington, Watertown and Belmont are a short drive or bus ride from the Red Line
+- Quincy and Malden have both the T and the commuter rail
+
+**Costs That Differ Between the City and the Suburbs**
+- Condo fees: common in Boston, where many homes are condos. A single-family home has no fee, but you pay for the roof, heating system and yard yourself.
+- Property taxes: rates and exemptions vary by town, so compare the yearly bill for a specific home. Boston offers a residential exemption to people who live in the home they own.
+- Cars and parking: many suburban households need two cars. In Boston, a deeded parking space can add a lot to the price.
+- Commuting: price a monthly train pass and station parking before you decide
+
+**How to Test the Decision**
+- Do your real commute from each place at rush hour
+- Spend a Saturday and a weeknight in each area
+- Compare two homes at the same total monthly cost, using our [mortgage calculator](/mortgage)
+
+**Frequently Asked Questions**
+
+Is it cheaper to live in Boston or the suburbs? It depends on the town. Some suburbs cost more than most of Boston, and others cost much less. For the same price, you'll usually get more space outside the city.
+
+What are the best suburbs of Boston for commuting by train? Look at towns with a commuter rail station on the line that reaches your side of downtown. Fitchburg Line towns such as Belmont and Concord go to North Station. Framingham/Worcester Line towns such as Wellesley and Natick go to South Station.
+
+Which Boston suburbs are walkable? Brookline, Somerville, Arlington, Watertown and parts of Newton and Medford have walkable centers with shops and restaurants.
+
+Should I rent before buying in the suburbs? Renting for a few months can help if you don't know the area. If you already know the town and plan to stay for several years, it may make sense to buy right away.`,
   },
   {
     slug: "top-school-districts-metrowest",
@@ -436,12 +464,13 @@ Is renting a good long-term option for a family? Generally not. Families benefit
   {
     slug: "how-to-know-when-its-time-to-sell",
     title: "How to Know When It's Time to Sell",
+    seoTitle: "When Is It Time to Sell Your House? Signs to Look For",
     excerpt: "The right time to sell has less to do with the market and more to do with whether your home still fits your life.",
     category: "Seller Guide",
     date: "September 11, 2026",
     img: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1973&auto=format&fit=crop&ixlib=rb-4.1.0",
     images: ["https://images.unsplash.com/photo-1512052841874-42cbf0701904?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0"],
-    content: `Sellers often ask some version of "is now a good time to sell?", hoping there's a market-timing answer. But trying to perfectly time the market is a losing game, even for professionals. The better question is whether your current home and situation are actually pointing you toward a move, regardless of [what the market is doing](/market).
+    content: `It's usually time to sell when your home no longer fits how you live, you have enough equity for your next move, and you know where you're going. Many sellers ask "is now a good time to sell?" and hope for a market-timing answer. But trying to perfectly time the market is a losing game, even for professionals. The better question is whether your current home and situation are actually pointing you toward a move, regardless of [what the market is doing](/market).
 
 **Signs Your Home No Longer Fits**
 A few patterns come up again and again with sellers who end up glad they moved:
@@ -458,6 +487,16 @@ Beyond how the home fits your life, it's worth checking a few practical boxes:
 
 **What Not to Base the Decision On**
 Trying to guess the exact top of the market is a common trap. Waiting for a "perfect" moment often means waiting indefinitely, while your actual life keeps moving forward. A more reliable approach: get clear on whether your home fits your next few years, not on predicting next month's headlines.
+
+**Does the Time of Year Matter?**
+Somewhat. In Greater Boston, homes usually sell fastest from May through July and slowest in January and February. If your timing is flexible, listing in early to mid spring puts your home in front of the most buyers. If it isn't, a home that's priced and prepared well can sell in any season.
+
+**When It Makes Sense to Wait**
+Selling isn't always the right call. Consider holding off if:
+- You bought recently and the cost of selling would use up most of your equity
+- You haven't lived in the home for two years, which can affect the tax exclusion on your gain
+- You don't yet know where you'd live next
+- One repair or renovation would solve the problem that's making you want to move
 
 **A Practical Readiness Checklist**
 Before listing, it's worth being able to answer:
@@ -625,6 +664,7 @@ Should a first-time buyer ever consider a fixer-upper? It depends entirely on ba
   {
     slug: "when-downsizing-makes-sense",
     title: "When Downsizing Makes Sense (and When It Doesn't)",
+    seoTitle: "Downsizing in Massachusetts: When It Makes Sense",
     excerpt: "Downsizing isn't automatically the right move just because the kids are gone. Here's how to tell if it actually makes sense for you.",
     category: "Life Stage",
     date: "November 10, 2026",
@@ -660,6 +700,23 @@ Downsizing doesn't have to mean a dramatic lifestyle change. Common paths includ
 That last option is worth taking seriously rather than treating as a fallback. It's one of our top recommendations for a specific kind of downsizer: someone who wants to travel more, wants zero maintenance responsibility, and doesn't want their equity tied up in another property. Renting after downsizing gives you full flexibility with none of the upkeep, which is exactly the tradeoff some homeowners are looking for at this stage of life, even though it wouldn't be the right call earlier on when raising a family.
 
 Plenty of MetroWest towns have [village-center condo options](/search) that let you stay close to the same community, restaurants, and friends while meaningfully reducing the home itself.
+
+**Downsizing to a Condo in Massachusetts**
+A condo is the most common move for downsizers here, because the association takes care of the roof, the snow and the landscaping. Before you commit, look closely at:
+- The monthly fee, what it covers and how often it has gone up
+- The reserve fund, and whether a special assessment is planned
+- Stairs and elevators. Many townhouses have bedrooms on the second floor, so ask for single-level living or a first-floor bedroom if that's part of why you're moving.
+- Storage, parking and guest parking
+- Rules on pets, renovations and rentals
+
+Compare the full monthly cost, including the condo fee, taxes and insurance, with what you spend on your house now. A lower price with a high fee may not save you much. Our guide to [buying a condo in Massachusetts](/blog/buying-condo-massachusetts) covers the documents to review.
+
+**Should You Sell First or Buy First?**
+- Selling first tells you exactly how much you have to spend, but you may need a short-term rental or an agreement to stay in the home for a while after closing
+- Buying first lets you move once, but you need the cash or financing to carry both homes
+- Making your purchase depend on selling your house lowers your risk, though some sellers won't accept it
+
+Talk to a lender before you list. Some homeowners use a home equity line, opened before the house goes on the market, to cover the gap.
 
 **A Practical Way to Decide**
 Walk through your home room by room and ask honestly how often each space actually gets used. If the answer is "rarely, but I like having it," that's a values question, not a financial one, and there's nothing wrong with keeping space you value, even if it's not "efficient." Downsizing makes the most sense when the unused space has become a burden rather than a comfort.
