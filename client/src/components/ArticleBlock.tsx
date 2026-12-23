@@ -10,7 +10,8 @@
  *   :::checklist Title    one item per line
  *   :::bars Title         "Label | number" per line
  *   :::note Title         callout text
- *   :::photo /path.jpeg | alt text | optional caption
+ *   :::photo /path.jpeg | alt text | optional caption | optional 4:3
+ *                         (photos are cropped to 16:9 unless the last cell says 4:3)
  */
 import { Check } from "lucide-react";
 
@@ -35,11 +36,11 @@ export default function ArticleBlock({ para, formatLine }: { para: string; forma
   const html = (s: string) => ({ dangerouslySetInnerHTML: { __html: formatLine(s) } });
 
   if (type === "photo") {
-    const [src, alt = "", caption] = cells(title);
+    const [src, alt = "", caption, shape] = cells(title);
     return (
       <figure className="my-8">
-        <img src={src} alt={alt} loading="lazy" className="w-full aspect-[16/9] object-cover rounded-2xl" />
-        {caption && <figcaption className="mt-2.5 text-sm text-[#5B6270] font-body">{caption}</figcaption>}
+        <img src={src} alt={alt} loading="lazy" className={`w-full ${shape === "4:3" ? "aspect-[4/3]" : "aspect-[16/9]"} object-cover rounded-2xl`} />
+        {caption && <figcaption className="mt-2.5 text-sm text-[#5B6270] font-body" {...html(caption)} />}
       </figure>
     );
   }
