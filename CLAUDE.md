@@ -72,4 +72,5 @@ CNAME             # bostonhomeguide.com
 - **Edit a page**: pages are in `client/src/pages/` — each is a single TSX file
 - **Add a page/route**: pages are code-split. In `client/src/App.tsx`, wrap the import in `lazyPage(() => import("./pages/X"))` and add it to both `ROUTES` and `PAGES` — don't import pages directly. `main.tsx` loads the current page's chunk before the first render so React doesn't blank out the prerendered HTML, then preloads the other pages in the background. Also add the URL to `client/public/sitemap.xml` so it gets prerendered
 - **Add a form field**: use react-hook-form + zod schema validation, then map to FUB API payload
+- **Blog post visuals**: posts can include tables, steps, checklists, bar charts, callouts and photos as `:::type` blocks (syntax at the top of `client/src/components/ArticleBlock.tsx`). A block is its own paragraph, with a blank line before and after. Every new post should have a hero photo, at least one photo in the body and at least one other visual
 - **Update market data**: `client/src/pages/Market.tsx` contains hardcoded chart data — update monthly

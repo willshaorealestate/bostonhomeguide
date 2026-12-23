@@ -15,6 +15,7 @@ import { submitToFub, isValidEmail } from "@/lib/fub";
 import { articles } from "@/data/blogPosts";
 import { allNeighborhoods } from "@/data/neighborhoods";
 import { AUTHOR, authorPerson } from "@/lib/author";
+import ArticleBlock, { articlePhotos, isArticleBlock } from "@/components/ArticleBlock";
 
 const HERO_IMAGE = "/images/site/boston-hero.webp";
 
@@ -180,7 +181,7 @@ function ArticleDetail({ slug }: { slug: string }) {
         <div className="container">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-10">
             <div className="lg:col-span-2">
-              <div className="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm prose prose-sm max-w-none">
+              <div className="bg-white rounded-2xl p-5 sm:p-8 border border-gray-100 shadow-sm prose prose-sm max-w-none">
                 {paragraphs.map((para, i) => {
                   const formatLine = (line: string) => {
                     let formatted = line.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
@@ -211,11 +212,13 @@ function ArticleDetail({ slug }: { slug: string }) {
                   const faqMatch = isFaqItem ? para.match(/^(.+?\?)\s+([\s\S]+)$/) : null;
 
                   let node: React.ReactNode;
-                  if (para.startsWith("**") && para.endsWith("**")) {
+                  if (isArticleBlock(para)) {
+                    node = <ArticleBlock para={para} formatLine={formatLine} />;
+                  } else if (para.startsWith("**") && para.endsWith("**")) {
                     node = (
-                      <h3 className="text-lg font-bold text-[#0D2137] mt-6 mb-3">
+                      <h2 className="text-xl md:text-2xl font-bold text-[#0D2137] mt-10 mb-3 leading-snug">
                         {para.replace(/\*\*/g, "")}
-                      </h3>
+                      </h2>
                     );
                   } else if (faqMatch) {
                     const [, question, answer] = faqMatch;
@@ -251,9 +254,9 @@ function ArticleDetail({ slug }: { slug: string }) {
                         {groups.map((group, gi) => {
                           if (group.type === "heading") {
                             return (
-                              <h3 key={gi} className="text-lg font-bold text-[#0D2137] mt-6 mb-3">
+                              <h2 key={gi} className="text-xl md:text-2xl font-bold text-[#0D2137] mt-10 mb-3 leading-snug">
                                 {group.lines[0].replace(/\*\*/g, "")}
-                              </h3>
+                              </h2>
                             );
                           }
                           if (group.type === "bullets") {
@@ -410,7 +413,7 @@ function blogPostingSchema(post: (typeof articles)[number]) {
     "@type": "BlogPosting",
     headline: post.title,
     description: post.excerpt,
-    image: [post.img, ...(post.images ?? [])].map(absoluteUrl),
+    image: [post.img, ...(post.images ?? []), ...articlePhotos(post.content)].map(absoluteUrl),
     ...(isNaN(published.getTime()) ? {} : { datePublished: published.toISOString().slice(0, 10) }),
     articleSection: post.category,
     mainEntityOfPage: `${SITE_URL}/blog/${post.slug}`,
