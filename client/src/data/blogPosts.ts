@@ -1336,4 +1336,78 @@ What if my spouse and I can't agree on selling? Your attorneys or a mediator can
 
 Should I keep the house for the kids' sake? It's an understandable instinct. Just make sure the full cost of the home fits your budget after the divorce, since a home you can't comfortably afford can add stress rather than stability.`,
   },
+  {
+    slug: "best-time-to-sell-house-massachusetts",
+    title: "When Is the Best Time to Sell a House in Massachusetts?",
+    excerpt: "Greater Boston homes sell fastest in late spring and early summer. Here's what the monthly numbers show, and when it makes sense to list at another time of year.",
+    category: "Seller Guide",
+    date: "December 24, 2026",
+    img: "https://images.unsplash.com/photo-1766705014355-4870e7af2034?q=80&w=1800&auto=format&fit=crop",
+    content: `In Greater Boston, homes tend to sell fastest in May, June and July and slowest in January and February. That makes early to mid spring the most popular time to list. It isn't the only good time, though, and the calendar matters less than price, condition and your own plans.
+
+**What the Monthly Numbers Show**
+We track MLS PIN sales across the towns we cover. From December 2025 through November 2026, the pattern was clear:
+- Homes that closed in June spent about 33 days on market. Homes that closed in February spent about 64.
+- May through July closings averaged slightly over asking price. From September through February, the average was slightly under.
+- June had nearly three times as many sales as February.
+
+:::bars Average days on market by closing month, December 2025 to November 2026
+Dec | 51
+Jan | 61
+Feb | 64
+Mar | 57
+Apr | 44
+May | 35
+Jun | 33
+Jul | 35
+Aug | 40
+Sep | 46
+Oct | 46
+Nov | 46
+
+These are closing dates. A home that closes in June usually went under contract in April or May, so sellers aiming for the busiest stretch often list between late March and early May. You can see the latest figures in our [market report](/market).
+
+**Why We Look at Days on Market**
+It's tempting to compare median prices month to month, but the mix of homes sold changes with the season. A few large homes closing in June can move the median without any one home being worth more. Days on market is a better short-term sign of how much demand there is.
+
+**The Case for Spring**
+- More buyers are looking, including families who want to move before the school year starts
+- Yards and exteriors look their best
+- Longer days make evening showings easier
+
+The tradeoff is competition. More of your neighbors are listing too, so buyers have more to compare your home with.
+
+:::photo https://images.unsplash.com/photo-1692397755872-e5f9594c20ca?q=80&w=1800&auto=format&fit=crop | White colonial house with black shutters and a red front door in summer
+
+**The Case for Fall**
+September and October bring a second, smaller wave. Buyers who missed out in spring are still looking, and many want to settle before the holidays. Homes take somewhat longer to sell than in June, so accurate pricing matters more.
+
+**The Case for Winter**
+Winter has fewer buyers but also fewer listings. People who tour homes in January often have a firm reason to move, such as a new job or a lease ending. If you need to sell in winter, a few things help:
+- Keep walks and driveways clear and lights on
+- Have photos taken before the snow, if you can
+- Price from recent sales, not from last spring's
+
+**When Your Own Timing Matters More**
+A job change, a new baby, a divorce or an estate rarely lines up with the spring market. Carrying a home for four extra months costs money: mortgage interest, taxes, insurance, heat and upkeep. Compare that cost with what you might gain by waiting. Our guide to [knowing when it's time to sell](/blog/how-to-know-when-its-time-to-sell) covers the personal side of the decision.
+
+**How Far Ahead to Start**
+For a spring listing, start in January or February:
+
+:::checklist Your spring listing checklist
+Get a [home valuation](/sell) based on recent sales in your town
+Decide which [improvements are worth making](/blog/home-improvements-that-add-value)
+Book painters, landscapers and other trades before they fill up
+If you have a septic system, schedule the Title 5 inspection
+
+**Frequently Asked Questions**
+
+What month do houses sell fastest in Massachusetts? In the Greater Boston towns we track, homes that closed in June spent the least time on market over the past year, at about 33 days. May and July were close behind.
+
+What is the slowest month to sell a house in Massachusetts? January and February closings took the longest over the past year, at about 60 to 64 days on market.
+
+Should I wait until spring to sell? If your timing is flexible, spring usually brings more buyers. If waiting means months of extra carrying costs, listing sooner can work out as well or better.
+
+Is it bad to sell a house in winter? No. There are fewer buyers, but there's also less competition from other listings. Good pricing and preparation matter more in winter than at any other time.`,
+  },
 ];
