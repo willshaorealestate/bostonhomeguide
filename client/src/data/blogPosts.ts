@@ -1410,4 +1410,71 @@ Should I wait until spring to sell? If your timing is flexible, spring usually b
 
 Is it bad to sell a house in winter? No. There are fewer buyers, but there's also less competition from other listings. Good pricing and preparation matter more in winter than at any other time.`,
   },
+  {
+    slug: "massachusetts-property-taxes-explained",
+    title: "Massachusetts Property Taxes: How They Work and How to Compare Towns",
+    seoTitle: "How Massachusetts Property Taxes Work, Town by Town",
+    excerpt: "How Massachusetts towns set tax rates, what Proposition 2½ does and doesn't limit, and how to file for an abatement if your assessment looks wrong.",
+    category: "Finance",
+    date: "December 29, 2026",
+    img: "/images/towns/winchester.jpeg",
+    content: `Every city and town in Massachusetts sets its own property tax rate, so two homes at the same price can have very different bills. To estimate a home's yearly tax, multiply its assessed value by the town's residential rate per $1,000. Here's how the system works and how to compare towns fairly.
+
+**How to Calculate a Property Tax Bill**
+The formula is simple: assessed value, divided by 1,000, times the tax rate. A home assessed at $800,000 in a town with a rate of $12 per $1,000 owes $9,600 a year.
+
+:::note Example
+$800,000 ÷ 1,000 × $12 = **$9,600 a year**
+
+The assessed value is the town's estimate, not your purchase price. It's based on values as of the January 1 before the fiscal year starts, so it often trails the current market.
+
+**Why a Low Rate Doesn't Always Mean a Low Bill**
+Towns with expensive homes often have lower rates, because each $1,000 of value brings in the same dollar from a larger base. Compare these two examples:
+
+:::table
+Assessed value | Rate per $1,000 | Yearly bill
+$1,500,000 | $10 | $15,000
+$700,000 | $14 | $9,800
+
+When you compare towns, look at the bill for a home you'd actually buy, not just the rate. Many of our [town guides](/neighborhoods) list the current residential rate.
+
+**What Proposition 2½ Limits**
+Proposition 2½ limits how much a town can raise in total. It doesn't cap your own bill. Under the [state's rules](https://www.mass.gov/doc/levy-limits-a-primer-on-proposition-2-12-0/download), a town's levy limit goes up each year by:
+- 2.5% of the previous year's limit
+- New growth, such as new construction added to the tax rolls
+- Any override that voters approve
+
+Voters can also approve a debt exclusion, a temporary increase that pays for a project such as a new school and ends when the debt is paid off. Your own bill can rise by more than 2.5% if your home's value goes up faster than other homes in town, or if voters approve one of these measures.
+
+:::photo /images/towns/northborough.jpeg | Colonial home in Northborough, Massachusetts
+
+**Residential Exemptions**
+Some communities, including Boston, Cambridge, Somerville, Brookline, Waltham and Watertown, offer a residential exemption that lowers the bill for people who live in the home they own. It can be worth thousands of dollars a year. If you're buying in one of these communities, check whether the listed tax bill already includes the seller's exemption, because yours may not start right away.
+
+**Other Ways to Lower a Bill**
+Towns also offer exemptions or deferrals for some older homeowners, veterans, people who are blind and others. The rules vary, so ask your local assessor's office what you qualify for.
+
+**How to File for an Abatement**
+If your assessment looks too high, you can ask the assessor for an abatement:
+
+:::steps
+Check your property record for mistakes, such as the wrong square footage or number of bathrooms
+Compare your assessment with similar homes nearby
+File the state abatement form with your assessor by the deadline
+
+In towns that bill quarterly, the application is due with the third-quarter payment, [usually February 1](https://www.sec.state.ma.us/divisions/cis/tax/property-abatement.htm). Pay the bill on time even if you're disputing it. Filing doesn't pause collection, and paying late can cost you the right to appeal.
+
+**What Buyers Should Budget**
+Lenders usually count property tax in your monthly payment. A $9,600 bill adds $800 a month, which affects how much you can borrow. Our [mortgage calculator](/mortgage) lets you enter the tax for a specific home.
+
+**Frequently Asked Questions**
+
+How are property taxes calculated in Massachusetts? Divide the assessed value by 1,000 and multiply by the town's residential tax rate. A home assessed at $800,000 with a $12 rate owes $9,600 a year.
+
+Can my property tax go up more than 2.5% in Massachusetts? Yes. Proposition 2½ limits the total a town can raise, not each homeowner's bill.
+
+When is the deadline to file for a property tax abatement? In towns that bill quarterly, it's usually February 1. Check the due date on your third-quarter bill to be sure.
+
+Will my taxes go up after I buy a house? A sale doesn't trigger an automatic reassessment in Massachusetts. Assessments are updated every year based on the wider market, so your value can still change.`,
+  },
 ];
