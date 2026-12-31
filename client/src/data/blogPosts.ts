@@ -1477,4 +1477,71 @@ When is the deadline to file for a property tax abatement? In towns that bill qu
 
 Will my taxes go up after I buy a house? A sale doesn't trigger an automatic reassessment in Massachusetts. Assessments are updated every year based on the wider market, so your value can still change.`,
   },
+  {
+    slug: "selling-house-as-is-massachusetts",
+    title: "Selling a House As-Is in Massachusetts: What You Still Have to Do",
+    seoTitle: "Selling a House As-Is in Massachusetts",
+    excerpt: "Selling as-is means you won't make repairs. It doesn't remove the state's requirements on smoke detectors, septic systems, lead paint or inspections.",
+    category: "Seller Guide",
+    date: "December 31, 2026",
+    img: "https://images.unsplash.com/photo-1613667650324-ed09383eb8e5?q=80&w=1800&auto=format&fit=crop",
+    content: `Selling a house as-is in Massachusetts means you're telling buyers you don't plan to make repairs. It's legal and common, especially for inherited homes and homes that need updating. It doesn't let you hide problems, and several state requirements still apply before you can close.
+
+:::checklist What you still need, even as-is
+Truthful answers to buyers' questions
+A smoke and carbon monoxide certificate
+A Title 5 inspection, if the home has a septic system
+Lead paint paperwork, if the home was built before 1978
+Access for the buyer's home inspection
+
+**What As-Is Means**
+An as-is listing sets expectations early: the price reflects the home's condition, and you aren't offering to fix things. Buyers can still inspect the home, and they can still ask for a credit. You're free to say no.
+
+**What You Still Have to Disclose**
+Massachusetts has no required statewide disclosure form for sellers. Even so:
+- You must answer questions truthfully. If a buyer asks whether the basement floods, "as-is" isn't an answer.
+- Your agent must tell buyers about any material defects they know of, even if nobody asks
+- You must disclose a septic system or cesspool
+
+Talk to a real estate attorney before you list if you know about a serious problem. Disclosing it up front is usually safer than having a buyer find it later.
+
+**Lead Paint Rules for Homes Built Before 1978**
+If your home was built before 1978, you have to tell the buyer whether you know of any lead paint in the home. If you don't know, you say so. You also give the buyer the state's [lead paint notification](https://www.mass.gov/service-details/property-transfer-lead-paint-notification) and copies of any lead reports you have before signing the purchase and sale agreement. To see whether the home has been tested before, search the address in the state's [lead history database](https://www.mass.gov/info-details/find-your-homes-lead-history).
+
+**The Buyer's Right to an Inspection**
+Since October 15, 2025, Massachusetts sellers and agents [can't require a buyer to waive a home inspection](https://www.mass.gov/info-details/residential-home-inspections), and can't accept an offer that says the buyer plans to waive it. This covers as-is sales too, with limited exceptions such as sales between relatives. Expect an inspection, and decide ahead of time how you'll respond to repair requests.
+
+**Smoke and Carbon Monoxide Certificate**
+You'll need a certificate from the local fire department showing that your smoke and carbon monoxide alarms meet the rules for a sale. If the alarms are old or missing, you have to fix that, even in an as-is sale.
+
+**Septic Systems**
+If the home has a septic system, it needs a [Title 5 inspection](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system) before the sale. The report is typically good for two years. The state requires the inspection, not a passing result, but a buyer using a mortgage will usually need the system to pass. If it fails, you and the buyer can agree in writing on who will replace it.
+
+**Who Buys As-Is Homes**
+- Buyers who want a lower price and plan to renovate
+- Builders and investors, who often move quickly but usually pay less
+- Buyers who like the location and can live with the condition
+
+Some loan types have condition standards, so a home with a failing roof or no working heat may limit you to cash or renovation-loan buyers.
+
+**Should You Sell As-Is or Make Repairs First?**
+As-is often makes sense when the home needs major work, you live far away, or you don't have the time or cash to renovate. If the problems are mostly cosmetic, a small amount of work can bring in more buyers. Cleaning, clearing out and fresh paint usually cost little compared with what they add. Our guide to [improvements that add value](/blog/home-improvements-that-add-value) can help you decide.
+
+It's worth asking for [two valuations](/sell): one as the home stands, and one after basic work. The gap tells you whether the effort pays.
+
+:::photo https://images.unsplash.com/photo-1618832515490-e181c4794a45?q=80&w=1800&auto=format&fit=crop | Kitchen covered in protective plastic during a renovation
+
+**Be Careful With Quick Cash Offers**
+Companies that advertise fast cash purchases charge for that speed through a lower price. Before you accept one, find out what the home would sell for on the open market in its current condition.
+
+**Frequently Asked Questions**
+
+Can you sell a house as-is in Massachusetts? Yes. You can decline to make repairs, but you still have to answer questions truthfully and meet the state's smoke alarm, septic and lead paint requirements.
+
+Can a buyer still get a home inspection on an as-is house? Yes. Sellers in Massachusetts can't make a sale depend on the buyer waiving an inspection, except in limited cases.
+
+Do I have to fix a failed septic system before selling? Not always. The seller and buyer can agree in writing that the buyer will replace it, but a buyer who needs a mortgage will usually need a passing Title 5 first. A cash buyer has more flexibility.
+
+Will I get less money selling as-is? Usually less than for a fully updated home, but you also avoid the cost, time and risk of repairs. Comparing both numbers for your home is the only way to know.`,
+  },
 ];
